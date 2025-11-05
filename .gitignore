@@ -1,0 +1,15 @@
+/target/
+*.jar
+*.class
+*.log
+*.iml
+.vscode/
+cookies.txt
+.idea/
+*.keystore
+*.db
+*.sqlite
+.DS_Store
+.settings/
+out/
+/.idea/
